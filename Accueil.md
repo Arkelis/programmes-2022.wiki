@@ -1,0 +1,1 @@
+Bienvenue sur le wiki ! Pour contribuer, se référer à la page [[Contribuer]].
