@@ -9,7 +9,7 @@
 
 Hy est un lisp en surcouche de Python. Il permet d'utiliser une syntaxe proche de Clojure ou de CL tout en utilisant les bibliothèques et l'environnement de Python.
 
-Les fichiers Hy sont des modules `.hy`. Une fois compilés, ils se comportent comme des modules Python classiques, on peut importer des fonctions Hy depuis Python et vice versa de manière transparente. Il faut simplement avoir importé le module `hy` au moins une fois lorsque le programme est lancé. Par exemple, dans le projet, `hy` est importé dans le fichier `manage.my`.
+Les fichiers Hy sont des modules `.hy`. Une fois compilés, ils se comportent comme des modules Python classiques, on peut importer des fonctions Hy depuis Python et vice versa de manière transparente. Il faut simplement avoir importé le module `hy` au moins une fois lorsque le programme est lancé. Par exemple, dans le projet, `hy` est importé dans le fichier `manage.py`.
 
 Pour en savoir plus :
 - [Site de Hy](https://docs.hylang.org/en/alpha/)
